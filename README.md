@@ -25,7 +25,7 @@ Currently exploring LLMs and local AI infrastructure.
 ## Core toolkit
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=bala-saran&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F220698548%3Fu%3D6f6c071cca19de8b54624b3722655cb054ce253e%26v%3D4" alt="bala-saran stack visual" />
+  <img src="avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F220698548%3Fu%3D6f6c071cca19de8b54624b3722655cb054ce253e%26v%3D4" alt="bala-saran stack visual" />
 </p>
 
 ## Selected work
