@@ -48,4 +48,4 @@ Currently exploring LLMs and local AI infrastructure.
   <img src="https://www.gitskins.com/api/section/heatmap?username=bala-saran&theme=satan" alt="bala-saran contribution activity" />
 </p>
 
-<p align="center"><sub>Balasaran.V · <a href="https://www.gitskins.com/readme-generator?template=community-recruiter-ready-danv">Recruiter-ready</a> template by <a href="https://www.gitskins.com/creators/itzz-shantanu">@itzz-shantanu</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=recruiter">Recruiter-ready</a> by GitSkins · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=bala-saran">GitSkins</a></sub></p>
+<p align="center"><sub>Balasaran.V </p>
