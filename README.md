@@ -47,5 +47,3 @@ Currently exploring LLMs and local AI infrastructure.
 <p align="center">
   <img src="https://www.gitskins.com/api/section/heatmap?username=bala-saran&theme=satan" alt="bala-saran contribution activity" />
 </p>
-
-<p align="center"><sub>Balasaran.V </p>
