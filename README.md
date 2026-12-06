@@ -1,349 +1,47 @@
-<div align="center" style="font-family:'Claude Sans','Inter','Segoe UI',sans-serif; color:#f5f7ff; background:linear-gradient(135deg,#06070d 0%,#0b1020 35%,#111827 100%); padding:24px 16px 32px; border-radius:24px;">
+<!-- Profile README for github.com/Bala-saran/Bala-saran --> <div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Balasaran.V&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%7C%20Data%20Science%20%7C%20Full-Stack%20Developer&descAlignY=58&descSize=18&descColor=ffffff" alt="header" />
 
-<!-- ANIMATED BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=280&section=header&text=BALA%20SARAN&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%7C%20Full%20Stack%20AI%20Developer&descAlignY=58&descSize=20&descColor=ffffff" width="100%" style="border-radius:22px; box-shadow:0 10px 30px rgba(255,255,255,0.15);"/>
+Developer passionate about AI and full-stack systems. I build, break, and learn — mostly open-source.
 
-<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvT4L1Y7FUT3vRpPLaUSNQs2KTh2Kp_Nc4aT6FGLriEA&s=10" width="45%" style="border-radius:18px; box-shadow:0 8px 24px rgba(255,255,255,0.12);"/>
+Learning patiently, building confidently — one concept at a time.
 
-<!-- INTRO TEXT -->
-<div align="center" style="max-width:920px; margin:10px auto 8px; padding:14px 18px; border-radius:20px; background:linear-gradient(135deg,rgba(255,255,255,0.06),rgba(138,43,226,0.12)); border:1px solid rgba(255,255,255,0.1); box-shadow:0 8px 24px rgba(0,0,0,0.2);">
-  <p style="margin:0 0 6px; font-family:'Georgia','Times New Roman',serif; font-size:24px; line-height:1.5; color:#f8fafc; font-weight:700; letter-spacing:0.3px;">
-    <span style="color:#8A2BE2;">Bala Saran</span> · AI Engineer
-  </p>
-  <p style="margin:0; font-family:'Georgia','Times New Roman',serif; font-size:17px; line-height:1.6; color:#d9e2f0; font-style:italic; letter-spacing:0.2px;">
-    Crafting thoughtful AI systems with elegance, clarity, and a touch of wonder.
-  </p>
+<img src="https://komarev.com/ghpvc/?username=Bala-saran&label=Profile%20Views&color=8a2be2&style=for-the-badge" alt="views" /> <img src="https://img.shields.io/github/followers/Bala-saran?label=Followers&style=for-the-badge&color=00F0FF&labelColor=0f0c29&logo=github" alt="followers" /> <img src="https://img.shields.io/badge/Salem-Tamil%20Nadu-8A2BE2?style=for-the-badge&logo=googlemaps&logoColor=white" alt="location" /> </div>
+🧠 About Me
+🎓 B.Tech AI & Data Science student — Hindusthan College of Technology, Salem
+🔭 Currently exploring LLMs and local AI infrastructure
+🌱 Building with Python, Java, TypeScript and Jupyter
+🤝 Open to AI/ML and full-stack collaborations
+📍 Salem, Tamil Nadu, India
+🏙️ The City I Built This Year
+
+Every building is a day; taller means more contributions.
+
+<div align="center"> <img src="./profile-3d-contrib/profile-night-green.svg" alt="3D contribution city" width="100%" /> </div>
+👥 Population — Profile Signal
+<div align="center">
+⭐ Stars	📦 Repos	👥 Followers	👣 Following
+Show Image	Show Image	Show Image	Show Image
 </div>
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=Bala-saran&label=Profile%20Views&color=8a2be2&style=for-the-badge" alt="profile views"/>
-&nbsp;
-<img src="https://img.shields.io/github/followers/Bala-saran?label=Followers&style=for-the-badge&color=00F0FF&labelColor=0f0c29" alt="followers"/>
-
-<br/>
-
-<!-- ABOUT ME -->
-<h2 align="center">🧠 About Me</h2>
-
-<table align="center" width="92%">
-<tr>
-<td align="center">
-<img src="https://img.shields.io/badge/-●%20●%20●-0D1117?style=flat-square&labelColor=0D1117" width="60"/>
-</td>
-</tr>
-<tr>
-<td>
-
-```yaml
-name: Bala Saran
-role: AI & Data Science Student
-aspiration: AI Engineer | Full Stack AI Developer
-location: Salem, Tamil Nadu, India
-current_focus:
-  - Generative AI & Large Language Models
-  - Retrieval Augmented Generation (RAG)
-  - LangChain & Agentic Workflows
-  - Computer Vision & MLOps
-philosophy: "Learning patiently, building confidently — one concept at a time."
-fun_fact: "I build, break, and learn — mostly open-source."
-```
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<table align="center" width="92%">
-<tr>
-<td width="20%" align="center">🚀<br/><sub><b>Building</b><br/>Real-world<br/>AI systems</sub></td>
-<td width="20%" align="center">🔭<br/><sub><b>Exploring</b><br/>LLMs, RAG &<br/>Computer Vision</sub></td>
-<td width="20%" align="center">🌱<br/><sub><b>Sharpening</b><br/>MLOps for<br/>production AI</sub></td>
-<td width="20%" align="center">🤝<br/><sub><b>Open to</b><br/>AI/ML & SaaS<br/>collaborations</sub></td>
-<td width="20%" align="center">⚡<br/><sub><b>Fueled by</b><br/>Curiosity &<br/>clean commits</sub></td>
-</tr>
-</table>
-
-<br/>
-
-<!-- CURRENT FOCUS -->
-<h2 align="center">🎯 Current Focus</h2>
-
+🏛️ Landmarks — Projects
+<table> <tr> <td width="50%" valign="top"> <h3><a href="https://github.com/Bala-saran/researchpilot-ai">🔬 researchpilot-ai</a></h3> An automated research discovery platform with seven modular agents, daily literature collection, research gap analysis, and a GitHub-powered dashboard.<br><br> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> </td> <td width="50%" valign="top"> <h3><a href="https://github.com/Bala-saran/AI-ML">🧪 AI-ML</a></h3> Hands-on work and learnings from an AI & Machine Learning internship — data science mini-projects built with Python and popular ML libraries.<br><br> <img src="https://img.shields.io/badge/Jupyter_Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white" /> </td> </tr> <tr> <td width="50%" valign="top"> <h3><a href="https://github.com/Bala-saran/Hospital-appointment-system">🏥 Hospital-appointment-system</a></h3> Hospital appointment management system.<br><br> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /> </td> <td width="50%" valign="top"> <h3><a href="https://github.com/Bala-saran/Hospital-appointment-backend">⚙️ Hospital-appointment-backend</a></h3> Backend service for the hospital appointment system.<br><br> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /> </td> </tr> <tr> <td width="50%" valign="top"> <h3><a href="https://github.com/Bala-saran/Ml-PROJECT-EMPLOYEE-ATTRITION">📉 Ml-PROJECT-EMPLOYEE-ATTRITION</a></h3> Machine learning project on employee attrition.<br><br> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> </td> <td width="50%" valign="top"> <h3><a href="https://github.com/Bala-saran/Denoise-Backend-Model">🔉 Denoise-Backend-Model</a></h3> Python backend model focused on signal/audio denoising.<br><br> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> </td> </tr> <tr> <td width="50%" valign="top"> <h3><a href="https://github.com/Bala-saran/One-MInute-Teacher">🎓 One-MInute-Teacher</a></h3> Micro-learning platform for bite-sized knowledge.<br><br> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> </td> <td width="50%" valign="top"> <h3><a href="https://github.com/Bala-saran/reality-x-nexus">🌐 reality-x-nexus</a></h3> Interactive, modern web experience built with TypeScript.<br><br> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> </td> </tr> <tr> <td colspan="2" valign="top"> <h3><a href="https://github.com/Bala-saran/Bala-s-portfolio">💼 Bala's Portfolio</a></h3> Personal developer portfolio — live at <a href="https://balasarans-portfolio.netlify.app/">balasarans-portfolio.netlify.app</a><br><br> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white" /> </td> </tr> </table>
+🧰 Tech Stack
 <div align="center">
 
-| 🔬 Exploring | 🛠️ Building With | 🎓 Mastering |
-|:---:|:---:|:---:|
-| Generative AI & LLMs | LangChain + RAG pipelines | Prompt Engineering |
-| Computer Vision (OpenCV) | TensorFlow & PyTorch models | MLOps fundamentals |
-| Full-Stack AI Apps | Flask & FastAPI backends | System Design for AI |
+Languages
 
-</div>
+<img src="https://skillicons.dev/icons?i=python,java,ts,html,css,sql&theme=dark" />
 
-<br/>
+AI / ML & Data
 
-<!-- TECH STACK -->
-<h2 align="center" style="margin-top:24px;">🧰 Tech Stack</h2>
+<img src="https://skillicons.dev/icons?i=py,tensorflow,pytorch,sklearn,pandas,numpy,opencv&theme=dark" />
 
-<div align="center" style="max-width:980px; margin:16px auto 24px; padding:22px 20px; border-radius:22px; background:rgba(6,10,18,0.92); border:1px solid rgba(255,255,255,0.08); box-shadow:0 10px 35px rgba(0,0,0,0.35);">
+Tools & Platforms
 
-### 💻 Languages
-<img src="https://skillicons.dev/icons?i=python,html,css,sql&theme=dark" /><br/><br/>
-
-### 🤖 AI & Machine Learning
-<img src="https://img.shields.io/badge/Artificial%20Intelligence-8A2BE2?style=for-the-badge&logo=openai&logoColor=00F0FF" />
-<img src="https://img.shields.io/badge/Machine%20Learning-00F0FF?style=for-the-badge&logo=scikit-learn&logoColor=0f0c29" /><br/><br/>
-
-### 🧩 Tools & Platforms
-<div style="display:flex; flex-wrap:wrap; justify-content:center; gap:12px; margin-top:8px;">
-  <img src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="VS Code" />
-  <img src="https://skillicons.dev/icons?i=pycharm&theme=dark" alt="PyCharm" />
-  <img src="https://img.shields.io/badge/Jupyter-Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
-  <img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" />
-  <img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" />
-  <img src="https://skillicons.dev/icons?i=react&theme=dark" alt="React" />
-  <img src="https://skillicons.dev/icons?i=sql&theme=dark" alt="SQL" />
-  <img src="https://skillicons.dev/icons?i=firebase&theme=dark" alt="Firebase" />
-  <img src="https://skillicons.dev/icons?i=googlecloud&theme=dark" alt="Google Cloud" />
-  <img src="https://skillicons.dev/icons?i=mongodb&theme=dark" alt="MongoDB" />
-  <img src="https://skillicons.dev/icons?i=colab&theme=dark" alt="Google Colab" />
-  <img src="https://skillicons.dev/icons?i=openai&theme=dark" alt="ChatGPT" />
-  <img src="https://skillicons.dev/icons?i=claude&theme=dark" alt="Claude" />
-</div><br/><br/>
-
-</div>
-
-<br/>
-
-<!-- FEATURED PROJECTS -->
-<h2 align="center">🚀 Featured Projects</h2>
-
-<div align="center">
-<table width="95%">
-<tr>
-<td width="50%" valign="top">
-
-### 🧪 [AI-ML](https://github.com/Bala-saran/AI-ML)
-Hands-on repository from an **AI & Machine Learning Internship** — featuring data science mini-projects and applied ML experiments built with Python and popular ML libraries.
-
-`Python` `Jupyter Notebook` `Machine Learning`
-
-</td>
-<td width="50%" valign="top">
-
-### 🌐 [Reality-X-Nexus](https://github.com/Bala-saran/reality-x-nexus)
-A TypeScript-powered project exploring interactive, modern web experiences with a focus on clean architecture and UI logic.
-
-`TypeScript` `Web`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🎓 [One Minute Teacher](https://github.com/Bala-saran/One-MInute-Teacher)
-A concept-driven micro-learning platform built to deliver bite-sized knowledge, designed with a modern TypeScript stack.
-
-`TypeScript` `EdTech`
-
-</td>
-<td width="50%" valign="top">
-
-### 🔉 [Denoise Backend Model](https://github.com/Bala-saran/Denoise-Backend-Model)
-A Python-based backend model focused on signal/audio denoising — applying ML techniques to clean noisy input data.
-
-`Python` `Machine Learning` `Backend`
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center">
-
-### 💼 [Bala's Portfolio](https://github.com/Bala-saran/Bala-s-portfolio)
-My personal developer portfolio — showcasing projects, skills, and journey as an AI & Full-Stack developer. Live at **[balasarans-portfolio.netlify.app](https://balasarans-portfolio.netlify.app/)**
-
-`TypeScript` `Portfolio` `Netlify`
-
-</td>
-</tr>
-</table>
-</div>
-
-<br/>
-
-<!-- GITHUB ANALYTICS -->
-<h2 align="center">📊 GitHub Analytics</h2>
-
+<img src="https://skillicons.dev/icons?i=vscode,pycharm,git,github,react,firebase,mongodb,colab&theme=dark" /> </div>
+📊 GitHub Analytics
+<div align="center"> <img height="170" src="https://github-readme-stats.vercel.app/api?username=Bala-saran&show_icons=true&theme=radical&hide_border=true&bg_color=0f0c29" /> <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bala-saran&layout=compact&theme=radical&hide_border=true&bg_color=0f0c29" /> </div>
+🤝 Connect With Me
 <div align="center">
 
-<a href="https://github.com/Bala-saran">
-  <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
-</a>
-<a href="https://github.com/Bala-saran?tab=repositories">
-  <img src="https://img.shields.io/badge/Repositories-View-8A2BE2?style=for-the-badge&logo=github&logoColor=00F0FF" alt="Repositories" />
-</a>
-<a href="https://github.com/Bala-saran?tab=followers">
-  <img src="https://img.shields.io/badge/Followers-Check-00F0FF?style=for-the-badge&logo=github&logoColor=0f0c29" alt="Followers" />
-</a>
+<a href="https://balasarans-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-302b63?style=for-the-badge&logo=googlechrome&logoColor=white" /></a> <a href="https://www.linkedin.com/in/balasaran-v-380523309"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a> <a href="https://x.com/BalaSaran07"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a> <a href="https://www.instagram.com/itzz._.bala._.7"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a> <a href="mailto:balasaran.dev@gmail.com"><img src="https://img.shields.io/badge/Email-8A2BE2?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
-</div>
-
-<br/>
-
-<!-- SNAKE CONTRIBUTION -->
-<h2 align="center">🐍 Contribution Snake</h2>
-<div align="center">
-<img src="https://raw.githubusercontent.com/Bala-saran/Bala-saran/output/github-contribution-grid-snake-dark.svg" width="95%"/>
-
-<sub>⚙️ Snake animation auto-generates once the <code>snake.yml</code> GitHub Action (below) runs on your profile repo</sub>
-</div>
-
-<br/>
-
-<!-- ACHIEVEMENTS -->
-<h2 align="center">🏆 Achievements</h2>
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Bala-saran&theme=radical&no-frame=true&no-bg=true&margin-w=15&row=1&column=7" />
-</div>
-
-<br/>
-
-<!-- CERTIFICATIONS -->
-<h2 align="center">📜 Certifications</h2>
-
-<div align="center">
-
-<details>
-<summary><b>🎓 Click to expand certifications</b></summary>
-<br/>
-
-| Certificate | Issuer | Focus Area |
-|:---|:---:|:---:|
-| 🤖 AI & Machine Learning Internship | Industry Internship Program | Applied ML, Data Science |
-| 🐍 Python for Data Science | Self-Paced Learning | Python, Pandas, NumPy |
-| 🧠 Deep Learning Fundamentals | Self-Paced Learning | TensorFlow, PyTorch, CNNs |
-
-
-<sub>📌 More certifications being added as the learning journey progresses.</sub>
-
-</details>
-
-</div>
-
-<br/>
-
-<!-- LEARNING ROADMAP -->
-<h2 align="center">🗺️ Learning Roadmap</h2>
-
-<table align="center" width="90%">
-<tr><td>
-
-| Stage | Milestone | Status |
-|:---:|:---|:---:|
-| 01 | Python & ML Foundations | ✅ Done |
-| 02 | Deep Learning — TensorFlow / PyTorch | ✅ Done |
-| 03 | Computer Vision — OpenCV | 🔄 In Progress |
-| 04 | Generative AI & LLMs | 🔄 In Progress |
-| 05 | RAG + LangChain | 🔄 In Progress |
-| 06 | MLOps & Deployment | 🔜 Upcoming |
-| 07 | Full-Stack AI Engineer | 🎯 Goal |
-
-</td></tr>
-</table>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Progress-57%25-8A2BE2?style=for-the-badge&labelColor=0D1117"/>
-<img src="https://progress-bar.dev/57/?title=Roadmap&width=300&color=00F0FF"/>
-
-</div>
-
-<br/>
-
-<!-- OPEN SOURCE -->
-<h2 align="center">🌍 Open Source Contributions</h2>
-
-<div align="center">
-
-<details>
-<summary><b>🔓 Click to see my open-source journey</b></summary>
-<br/>
-
-- 🌱 Actively exploring beginner-friendly issues in **AI/ML** and **web development** repositories
-- 🛠️ Building and maintaining personal open-source projects (see Featured Projects above)
-- 🤝 Aiming to contribute to **LangChain**, **OpenCV**, and other GenAI ecosystem tools
-- ⭐ Star-ing and learning from high-quality repositories to understand production-grade code
-
-</details>
-
-</div>
-
-<br/>
-
-<!-- QUOTE OF THE DAY -->
-<h2 align="center">💭 Quote of the Day</h2>
-
-<div align="center">
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
-</div>
-
-<br/>
-
-<!-- FUN FACTS -->
-<h2 align="center">🎉 Fun Facts</h2>
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="25%">🌙<br/><b>Night Owl Coder</b><br/><sub>Best debugging happens after midnight</sub></td>
-<td align="center" width="25%">☕<br/><b>Fuel: Coffee</b><br/><sub>Code compiles faster with caffeine</sub></td>
-<td align="center" width="25%">🧩<br/><b>Puzzle Lover</b><br/><sub>ML problems = giant puzzles</sub></td>
-<td align="center" width="25%">📚<br/><b>Forever Student</b><br/><sub>Always one tutorial deep</sub></td>
-</tr>
-</table>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-### 💜 "The best way to predict the future is to build it — one model, one commit at a time."
-
-</div>
-
-<br/>
-
-<div align="center" style="margin:8px 0 16px;">
-  <p style="margin:0 0 8px; font-size:15px; font-weight:700; color:#f8fafc; letter-spacing:0.3px;">Connect with me</p>
-  <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:8px;">
-    <a href="https://balasarans-portfolio.netlify.app/" style="display:inline-flex; align-items:center; justify-content:center; width:34px; height:34px; border-radius:50%; background:#8A2BE2; box-shadow:0 4px 12px rgba(138,43,226,0.25);">
-      <img src="https://img.icons8.com/ios-filled/24/ffffff/globe.png" alt="Portfolio" />
-    </a>
-    <a href="https://www.linkedin.com/in/balasaran-v-380523309" style="display:inline-flex; align-items:center; justify-content:center; width:34px; height:34px; border-radius:50%; background:#0A66C2; box-shadow:0 4px 12px rgba(10,102,194,0.25);">
-      <img src="https://img.icons8.com/ios-filled/24/ffffff/linkedin.png" alt="LinkedIn" />
-    </a>
-    <a href="https://x.com/BalaSaran07" style="display:inline-flex; align-items:center; justify-content:center; width:34px; height:34px; border-radius:50%; background:#000000; box-shadow:0 4px 12px rgba(0,0,0,0.25);">
-      <img src="https://img.icons8.com/ios-filled/24/ffffff/twitter.png" alt="X" />
-    </a>
-    <a href="https://www.instagram.com/itzz._.bala._.7" style="display:inline-flex; align-items:center; justify-content:center; width:34px; height:34px; border-radius:50%; background:linear-gradient(135deg,#f58529,#dd2a7b,#8134af,#515bd4); box-shadow:0 4px 12px rgba(221,42,123,0.25);">
-      <img src="https://img.icons8.com/ios-filled/24/ffffff/instagram-new.png" alt="Instagram" />
-    </a>
-    <a href="mailto:balasaran.dev@gmail.com" style="display:inline-flex; align-items:center; justify-content:center; width:34px; height:34px; border-radius:50%; background:#ffffff; box-shadow:0 4px 12px rgba(255,255,255,0.12);">
-      <img src="https://img.icons8.com/ios-filled/24/8A2BE2/gmail.png" alt="Email" />
-    </a>
-  </div>
-</div>
-
-<br/>
-
-<!-- FOOTER WAVE -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=150&section=footer&animation=fadeIn" width="100%"/>
-
-<div align="center">
-<sub>⚡ Crafted with passion by <b>Bala Saran</b> — thanks for stopping by!</sub>
-</div>
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" /> </div>
